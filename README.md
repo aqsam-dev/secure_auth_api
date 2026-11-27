@@ -205,7 +205,7 @@ Each feature lives in its own module (routes, controller, service, schemas) so t
 **Prerequisites:** Node.js 20+, PostgreSQL 16+.
 
 ```bash
-git clone https://github.com/aqsam-dev/secureauth-api.git
+git clone https://github.com/YOUR-USERNAME/secureauth-api.git
 cd secureauth-api
 npm install
 cp .env.example .env     # then fill in the values
@@ -263,4 +263,4 @@ curl -X POST http://localhost:3000/auth/register \
 ## Author
 
 **Aqsam Shahid** · Rawalpindi, Pakistan
-[GitHub](https://github.com/aqsam-dev) · [LinkedIn](https://linkedin.com/in/aqsam-shahid) · aforaqsam@gmail.com
+[GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://linkedin.com/in/YOUR-USERNAME) · aforaqsam@gmail.com
